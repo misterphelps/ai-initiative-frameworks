@@ -153,6 +153,6 @@ If no candidate passes, look at the tools you already use. Many include AI featu
 
 SIMPLER is a framework by Paul Phelps of Productivity Engines, LLC, developed for his forthcoming book on AI roadmaps. This summary is licensed under CC BY 4.0. Credit: Paul Phelps, Productivity Engines.
 
-Repository (planned location): https://github.com/misterphelps/ai-initiative-frameworks
+Repository (PLANNED URL): https://github.com/misterphelps/ai-initiative-frameworks
 
 If you would like to talk it through, you can book an optional 30-minute conversation with Paul: https://calendar.app.google/HQVBuroYopFdvZiC9

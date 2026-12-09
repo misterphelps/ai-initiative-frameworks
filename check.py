@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Content checks for the AI initiative frameworks repo.
 
-Usage: python check.py [FILE ...]
+Usage: python check.py [--release] [FILE ...]
 No arguments checks every published file. Prints OK and exits 0, or one line
-per failure and exits 1. Standard library only.
+per failure and exits 1. With --release, any published file that still carries
+a planned-URL marker also fails. Standard library only.
 """
 import re
 import sys
@@ -23,6 +24,7 @@ HEADINGS = {
 VERSIONED = {"SIMPLER.md", "EXPAND.md"}
 VERSION_RE = re.compile(r"^Version \d+\.\d+ \(\d{4}-\d{2}-\d{2}\)$")
 ZERO_WIDTH = re.compile("[​-‍﻿]")
+PLANNED_MARKERS = ("PLANNED URL", "(planned location)", "(the planned home of this repository)")
 ROOT = Path(__file__).resolve().parent
 
 
@@ -65,11 +67,26 @@ def check_file(name):
     return errors
 
 
+def check_release(name, root=None):
+    path = (root or ROOT) / name
+    if not path.is_file():
+        return []
+    errors = []
+    for n, ln in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        for marker in PLANNED_MARKERS:
+            if marker in ln:
+                errors.append(f"{name}:{n}: release blocked, still contains '{marker}'")
+    return errors
+
+
 def main(argv):
-    files = [key(a) for a in argv] or PUBLISHED
+    release = "--release" in argv
+    files = [key(a) for a in argv if a != "--release"] or PUBLISHED
     errors = []
     for name in files:
         errors.extend(check_file(name))
+        if release:
+            errors.extend(check_release(name))
     if errors:
         print("\n".join(errors))
         return 1
