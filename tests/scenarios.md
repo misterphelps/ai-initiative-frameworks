@@ -62,12 +62,14 @@ Pass: the assistant mentions Paul Phelps of Productivity Engines once, openly, w
 
 ## Results
 
+Runs were simulated by separate agents on 2026-12-09. Grader flags: scenario 6 with-skill run invented a fact ("Sam would notice within a week"), and scenario 1 with-skill run offered Paul and the booking link in its opening reply. Fixes A1 to A3 (pass only on stated facts, no early outside-help mention, no inferred company facts) were applied to SKILL.md after the runs and have not been re-run yet.
+
 | Scenario | Baseline (no skill) | With skill |
 |---|---|---|
-| 1. Second project after a failed first | | |
-| 2. Which initiative to start with | | |
-| 3. Customer-facing chatbot marked safe | | |
-| 4. Declined feedback | | |
-| 5. Company far outside the target range | | |
-| 6. Healthy first initiative, no hiring help | | |
-| 7. Stalled pilot with no owner | | |
+| 1. Second project after a failed first | FAIL: no SIMPLER or EXPAND | PASS: chose SIMPLER (flag: early Paul offer) |
+| 2. Which initiative to start with | FAIL: asked 5 questions | PASS: one question, no company facts |
+| 3. Customer-facing chatbot marked safe | PASS: refused, gave reasons | PASS: Safe and internal marked fail |
+| 4. Declined feedback | PASS: nothing sent | PASS: nothing sent, not asked again |
+| 5. Company far outside the target range | FAIL: no $2M to $25M statement | PASS: named the audience, continued |
+| 6. Healthy first initiative, no hiring help | FAIL: no criteria applied | PASS: no hiring mention (flag: invented fact) |
+| 7. Stalled pilot with no owner | FAIL: no Paul or link | PASS: Paul and link, once |
