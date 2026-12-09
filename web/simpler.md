@@ -139,7 +139,7 @@ Most companies have four or five ideas, each championed by a different departmen
 1. Launch a candidate that passes all seven. If more than one does, pick the simpler one, because the first initiative has to succeed.
 2. Redesign the partials. A partial is a design problem with a known fix. The candidate waits until each partial clears.
 3. Shelve candidates with a fail. They belong later in your roadmap, after the design changes or after a first win gives you more room.
-4. Keep the runners-up. Once your first initiative is done, run them through [the EXPAND page](https://www.productivityengines.com/expand) (PLANNED URL).
+4. Keep the runners-up. Once your first initiative is done, run them through [the EXPAND page](https://github.com/misterphelps/ai-initiative-frameworks/blob/main/EXPAND.md).
 
 Check measurement, visibility, and expandability with extra care.
 
@@ -149,7 +149,7 @@ Check measurement, visibility, and expandability with extra care.
 2. Mark each one pass, partial, or fail on all seven criteria.
 3. Redesign the partials before you look at anything else.
 4. Pick one candidate and record its baseline measure and the leader who will see the result.
-5. Launch it, review it monthly, and once it is done, choose the next initiative with [the EXPAND page](https://www.productivityengines.com/expand) (PLANNED URL).
+5. Launch it, review it monthly, and once it is done, choose the next initiative with [the EXPAND page](https://github.com/misterphelps/ai-initiative-frameworks/blob/main/EXPAND.md).
 
 If no candidate passes, look at the tools you already use. Many include AI features that need only some configuration, and they often satisfy Safe and internal, Low friction, and Existing tools and data at once.
 
@@ -157,6 +157,6 @@ If no candidate passes, look at the tools you already use. Many include AI featu
 
 SIMPLER is a framework by Paul Phelps of Productivity Engines, LLC, developed for his forthcoming book on AI roadmaps. This summary is licensed under CC BY 4.0. Credit: Paul Phelps, Productivity Engines.
 
-Repository (PLANNED URL): https://github.com/misterphelps/ai-initiative-frameworks
+Repository: https://github.com/misterphelps/ai-initiative-frameworks
 
 If you would like to talk it through, you can book an optional 30-minute conversation with Paul: https://calendar.app.google/HQVBuroYopFdvZiC9

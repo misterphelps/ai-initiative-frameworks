@@ -63,7 +63,7 @@ If you want a second set of eyes on your own candidates, Paul is happy to talk. 
 
 ## Feedback
 
-Tell Paul what was confusing, what did not fit your company, or what is missing. Use GitHub Issues at github.com/misterphelps/ai-initiative-frameworks (the planned home of this repository) or email paul@productivityengines.com. See [CONTRIBUTING.md](CONTRIBUTING.md) for what makes feedback useful.
+Tell Paul what was confusing, what did not fit your company, or what is missing. Use GitHub Issues at github.com/misterphelps/ai-initiative-frameworks or email paul@productivityengines.com. See [CONTRIBUTING.md](CONTRIBUTING.md) for what makes feedback useful.
 
 ## What is not here
 

@@ -4,7 +4,7 @@ Maintained by Paul Phelps, Productivity Engines, LLC. Feedback on the SIMPLER an
 
 ## How to send it
 
-- Open an issue on GitHub at github.com/misterphelps/ai-initiative-frameworks (the planned home of this repository).
+- Open an issue on GitHub at github.com/misterphelps/ai-initiative-frameworks.
 - Or email paul@productivityengines.com.
 
 ## What makes feedback useful

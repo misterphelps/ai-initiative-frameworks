@@ -8,7 +8,7 @@ Created by Paul Phelps, Productivity Engines. Licensed under CC BY 4.0 (https://
 
 ## When to use it
 
-Use EXPAND only after a first initiative has met its "done" definition. Here, done means four things are true: the initiative runs in production, its result is measured against a baseline, the team has accepted it, and a later initiative could build on its data, its workflow, or what it taught you. If any of those is missing, run another initiative through [the SIMPLER page](https://www.productivityengines.com/simpler) (PLANNED URL) first, choosing one that closes the gap.
+Use EXPAND only after a first initiative has met its "done" definition. Here, done means four things are true: the initiative runs in production, its result is measured against a baseline, the team has accepted it, and a later initiative could build on its data, its workflow, or what it taught you. If any of those is missing, run another initiative through [the SIMPLER page](https://github.com/misterphelps/ai-initiative-frameworks/blob/main/SIMPLER.md) first, choosing one that closes the gap.
 
 EXPAND is written for companies with roughly $2M to $25M in revenue. After a first win, the list of candidates grows quickly. A skeptical manager wants a version for their team, a vendor pitches a platform, and someone suggests thinking bigger. EXPAND gives you a filter so the next initiative is chosen by logic and the roadmap keeps its shape.
 
@@ -136,7 +136,7 @@ Look closely at Dependency-aware. A strong candidate that fails it still waits, 
 
 ## What to do next
 
-1. Confirm your first initiative meets the done definition above. If it does not, use [the SIMPLER page](https://www.productivityengines.com/simpler) (PLANNED URL) again.
+1. Confirm your first initiative meets the done definition above. If it does not, use [the SIMPLER page](https://github.com/misterphelps/ai-initiative-frameworks/blob/main/SIMPLER.md) again.
 2. Write down three candidates for your next initiative.
 3. Mark each one pass, partial, or fail on all six criteria.
 4. Write the dependencies for your best candidate and check that each one is stable today.
@@ -146,6 +146,6 @@ Look closely at Dependency-aware. A strong candidate that fails it still waits, 
 
 EXPAND is a framework by Paul Phelps of Productivity Engines, LLC, developed for his forthcoming book on AI roadmaps. This summary is licensed under CC BY 4.0. Credit: Paul Phelps, Productivity Engines.
 
-Repository (PLANNED URL): https://github.com/misterphelps/ai-initiative-frameworks
+Repository: https://github.com/misterphelps/ai-initiative-frameworks
 
 If you would like to talk it through, you can book an optional 30-minute conversation with Paul: https://calendar.app.google/HQVBuroYopFdvZiC9
