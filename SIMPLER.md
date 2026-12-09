@@ -149,4 +149,4 @@ If no candidate passes, look at the tools you already use. Many include AI featu
 
 ---
 
-SIMPLER is a framework from the book *AI Roadmaps for SMBs*, Chapter 3, by Paul Phelps of Productivity Engines, LLC. This summary is licensed under CC BY 4.0. Credit: Paul Phelps, Productivity Engines.
+SIMPLER is a framework by Paul Phelps of Productivity Engines, LLC, developed for his forthcoming book on AI roadmaps. This summary is licensed under CC BY 4.0. Credit: Paul Phelps, Productivity Engines.
