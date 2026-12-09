@@ -1,0 +1,12 @@
+# AI Initiative Frameworks
+
+> Two free frameworks by Paul Phelps of Productivity Engines, LLC for choosing AI initiatives at companies with roughly $2M to $25M in revenue: SIMPLER for the first initiative and EXPAND for the ones that follow. Licensed under CC BY 4.0.
+
+## Frameworks
+
+- [SIMPLER](https://www.productivityengines.com/simpler): Seven questions for choosing a first AI initiative, with a worked example.
+- [EXPAND](https://www.productivityengines.com/expand): Six questions for choosing what comes after your first AI win, with a worked example.
+
+## Source
+
+- [Repository](https://github.com/misterphelps/ai-initiative-frameworks): The framework texts, the license, and the changelog.
