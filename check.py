@@ -23,20 +23,22 @@ HEADINGS = {
 }
 VERSIONED = {"SIMPLER.md", "EXPAND.md"}
 VERSION_RE = re.compile(r"^Version \d+\.\d+ \(\d{4}-\d{2}-\d{2}\)$")
-ZERO_WIDTH = re.compile("[​-‍﻿]")
+ZERO_WIDTH = re.compile("[\u200b-\u200d\ufeff]")
 PLANNED_MARKERS = ("PLANNED URL", "(planned location)", "(the planned home of this repository)")
 ROOT = Path(__file__).resolve().parent
 
 
 def key(arg):
-    """Normalize a path argument to a repo-relative posix key."""
+    """Normalize a path argument to a repo-relative posix key.
+
+    Relative paths resolve against the current folder, then must sit under
+    ROOT. Anything else keeps its posix form and gets only the generic checks.
+    """
     p = Path(arg)
-    if p.is_absolute():
-        try:
-            return p.resolve().relative_to(ROOT).as_posix()
-        except ValueError:
-            return p.as_posix()
-    return p.as_posix().lstrip("./") if p.as_posix().startswith("./") else p.as_posix()
+    try:
+        return (Path.cwd() / p).resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        return p.as_posix()
 
 
 def check_file(name):

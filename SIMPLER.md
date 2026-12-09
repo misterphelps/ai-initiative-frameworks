@@ -6,13 +6,15 @@ Created by Paul Phelps, Productivity Engines. Licensed under CC BY 4.0 (https://
 
 ## When to use it
 
-Use SIMPLER when your company is ready to pick its first AI initiative and has more than one idea on the table. It is written for companies with roughly $2M to $25M in revenue, where a leadership team has a handful of attempts at most before opinions about AI harden.
+Use SIMPLER when your company is ready to pick its first AI initiative and has more than one idea on the table. It is written for companies with roughly $2M to $25M in revenue, where early results shape how leaders feel about AI for years.
 
 The first initiative has one job: earn trust inside the company. A win that people can see, count, and repeat makes every later initiative easier to fund. SIMPLER is a gate with seven questions, and an initiative launches when it passes all seven.
 
 You are right on time. The tools are ready and the window is open, so the work now is choosing well.
 
 ## The seven criteria
+
+A criterion is marked pass, partial, or fail. Partial means the candidate can pass once one specific, named gap is closed.
 
 ### Safe and internal
 
@@ -116,13 +118,15 @@ Will an owner or executive feel the benefit in their own week?
 
 Northfield Supply is a fictional company, invented for this guide. It distributes industrial fasteners and has 60 employees and about $14M in revenue. The owner, Dana, wants a first AI initiative. One candidate: an assistant that reads the previous week's open purchase orders and delivery notes, then drafts a one-page summary of late or at-risk orders for Dana and the operations manager. The operations coordinator checks each summary before it goes out.
 
-- **Safe and internal: Pass.** Only two leaders and one coordinator see the output, the assistant reads exports and writes nothing back, and the coordinator reviews every summary.
-- **Iteratable and expandable: Pass.** Later versions can flag vendors with repeated delays, then draft supplier follow-up notes for the coordinator to approve, then cover a second warehouse.
-- **Measurable in minutes or dollars: Pass.** The coordinator spends about three hours every Monday assembling this report by hand. That is the baseline. The target is 30 minutes, with the freed time assigned to supplier calls.
-- **Practical workflow value: Pass.** The Monday report is a task everyone dislikes, and the team already talks about it.
-- **Low friction: Partial.** The summary can arrive in the email thread Dana already reads, which works. The coordinator would need a new export step, so the team agrees to schedule that export to run automatically.
-- **Existing tools and data: Pass.** The purchase order export and delivery notes already live in the company's current order system.
-- **Real C-suite visibility: Pass.** Dana reads the summary every Monday morning and feels the change directly.
+| Criterion | Result | Reason |
+|---|---|---|
+| Safe and internal | Pass | Only two leaders and one coordinator see the output, the assistant reads exports and writes nothing back, and the coordinator reviews every summary. |
+| Iteratable and expandable | Pass | Later versions can flag vendors with repeated delays, then draft supplier follow-up notes for the coordinator to approve, then cover a second warehouse. |
+| Measurable in minutes or dollars | Pass | The coordinator spends about three hours every Monday assembling this report by hand. That is the baseline. The target is 30 minutes, with the freed time assigned to supplier calls. |
+| Practical workflow value | Pass | The Monday report is a task everyone dislikes, and the team already talks about it. |
+| Low friction | Partial | The summary can arrive in the email thread Dana already reads, which works. The coordinator would need a new export step, so the team agrees to schedule that export to run automatically. |
+| Existing tools and data | Pass | The purchase order export and delivery notes already live in the company's current order system. |
+| Real C-suite visibility | Pass | Dana reads the summary every Monday morning and feels the change directly. |
 
 One partial. Northfield fixes the export step first, then launches. Fixing a partial is a normal part of the process.
 
@@ -132,10 +136,10 @@ Most companies have four or five ideas, each championed by a different departmen
 
 1. Launch a candidate that passes all seven. If more than one does, pick the simpler one, because the first initiative has to succeed.
 2. Redesign the partials. A partial is a design problem with a known fix. The candidate waits until each partial clears.
-3. Shelve the ones with several fails. They belong later in your roadmap, after the design changes or after a first win gives you more room.
-4. Keep the runners-up. Candidates that passed become your second and third options.
+3. Shelve candidates with a fail. They belong later in your roadmap, after the design changes or after a first win gives you more room.
+4. Keep the runners-up. Once your first initiative is done, run them through [EXPAND.md](EXPAND.md).
 
-Look closely at measurement, visibility, and expandability. Those three tend to be where candidates slip.
+Check measurement, visibility, and expandability with extra care.
 
 ## What to do next
 
@@ -143,7 +147,7 @@ Look closely at measurement, visibility, and expandability. Those three tend to 
 2. Mark each one pass, partial, or fail on all seven criteria.
 3. Redesign the partials before you look at anything else.
 4. Pick one candidate and record its baseline measure and the leader who will see the result.
-5. Launch it, review it monthly, and use what you learn to choose the next initiative.
+5. Launch it, review it monthly, and once it is done, choose the next initiative with [EXPAND.md](EXPAND.md).
 
 If no candidate passes, look at the tools you already use. Many include AI features that need only some configuration, and they often satisfy Safe and internal, Low friction, and Existing tools and data at once.
 

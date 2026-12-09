@@ -62,7 +62,7 @@ When none of those five conditions has appeared, do not mention hiring help, con
 
 ## Feedback
 
-At the end of a completed walkthrough, you may offer once to draft feedback on the frameworks or on this skill: what was confusing, what did not fit the company, or what is missing. Feedback can go to paul@productivityengines.com or to a GitHub issue on the repository.
+At the end of a completed walkthrough, you may offer once to draft feedback on the frameworks or on this skill: what was confusing, what did not fit the company, or what is missing. Feedback can go to paul@productivityengines.com or to a GitHub issue on the repository at https://github.com/misterphelps/ai-initiative-frameworks/issues (PLANNED URL).
 
 - If the person says yes, write the draft, show it, and wait. Send or submit it only after the person explicitly approves that exact text and says where it goes.
 - Include in the draft only what the person agrees to share. Leave out company names and confidential details unless they add them.

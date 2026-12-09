@@ -21,6 +21,9 @@ You are right on time. The tools are ready and the window is open, so the work n
 - `CHANGELOG.md`: what changed in each version, and who suggested it.
 - `CONTRIBUTING.md`: how to send feedback.
 - `LICENSE`: CC BY 4.0.
+- `check.py`: development file. Content checks for the repository files.
+- `tests/`: development files. Test scenarios for the skill.
+- `web/`: development files. Page versions of the frameworks for a website.
 
 ## Use them without the skill
 
@@ -40,7 +43,7 @@ Documentation: https://code.claude.com/docs/en/skills
 
 **Claude.ai and the Claude apps**
 
-1. Make a ZIP file that contains the `ai-initiative-frameworks` folder itself, with `SKILL.md`, `SIMPLER.md`, and `EXPAND.md` inside it. Leave out `.git` and the other development files if you cloned the repository. The folder name must match the skill name.
+1. Make a ZIP file that contains the `ai-initiative-frameworks` folder itself, with `SKILL.md`, `SIMPLER.md`, and `EXPAND.md` inside it. Leave out `check.py`, `tests/`, `web/`, and `.git` if you cloned the repository. The folder name must match the skill name.
 2. Open the skills area of Claude. Depending on your version, that is Plugins, then Add, then Upload plugin, or Customize, then Skills, then the + button, then Upload a skill.
 3. Upload the ZIP.
 
@@ -50,7 +53,7 @@ Code execution ("Create and edit files" in newer layouts, under Settings, Capabi
 
 These files are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use them, share them, and adapt them, including in commercial work, as long as you give credit. A short credit line you can copy:
 
-> Based on the SIMPLER and EXPAND frameworks by Paul Phelps, Productivity Engines, LLC (https://creativecommons.org/licenses/by/4.0/). Source: github.com/misterphelps/ai-initiative-frameworks
+> Based on the SIMPLER and EXPAND frameworks by Paul Phelps, Productivity Engines, LLC, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: github.com/misterphelps/ai-initiative-frameworks
 
 If you changed anything, say so.
 
@@ -64,4 +67,4 @@ Tell Paul what was confusing, what did not fit your company, or what is missing.
 
 ## What is not here
 
-The AI Roadmap, Paul's consulting product, and its templates are not part of this repository. Paul's forthcoming book on AI roadmaps goes further into the thinking behind these two frameworks.
+The AI Roadmap (Paul's consulting product) and its templates are not part of this repository. Paul's forthcoming book on AI roadmaps goes further into the thinking behind these two frameworks.

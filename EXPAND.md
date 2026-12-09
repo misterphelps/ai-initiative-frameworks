@@ -71,7 +71,7 @@ Does it advance the plan you already have, or does it answer whoever is asking r
 
 **Fails when:**
 - Enthusiasm is the only argument for it.
-- It would pull attention toward a fifth or sixth direction at once.
+- It would open a new direction while current ones are unfinished.
 - It skips ahead of work the roadmap already put first, with no reason given.
 
 ### Non-redundant
@@ -106,14 +106,16 @@ Does everything it needs from your earlier initiatives exist today and run relia
 
 Northfield Supply is a fictional company, invented for this guide. It distributes industrial fasteners and has 60 employees and about $14M in revenue. Its first initiative, the weekly late-order summary for Dana, the owner, and the operations manager, has met the done definition. It runs every Monday, the report that took three hours now takes about 30 minutes, the operations coordinator trusts it, and the team has started asking what else could work this way.
 
-The next candidate is an order accuracy check. Before a new sales order is released to the warehouse, an assistant compares it against the quote the customer approved and flags mismatches in quantity, size, or price for a person to review. It serves the sales team and the warehouse.
+The next candidate is a purchase order check. Before a purchase order goes to a supplier, an assistant compares it against the sales order it fulfills and flags mismatches in quantity, size, or price for a person to review. It serves purchasing and sales.
 
-- **Evidence-based: Pass.** Months of Monday summaries showed that a large share of late orders traced back to mismatches between the quote and the order entered for the warehouse.
-- **Cross-functional: Pass.** Sales and the warehouse both change how they work. The warehouse lead has volunteered to be the champion.
-- **Precedent-setting: Pass.** The comparison method and its test set of real orders could later check invoices against purchase orders.
-- **Aligned to the roadmap: Pass.** Dana's roadmap already lists order accuracy as a priority for the coming quarter.
-- **Non-redundant: Pass.** Checking orders for errors is a different category of work from summarizing late ones.
-- **Dependency-aware: Partial.** The check needs the quote export that the first initiative set up to run automatically, and that export has failed twice in the past month. The initiative goes next on the roadmap and waits until the export runs cleanly.
+| Criterion | Result | Reason |
+|---|---|---|
+| Evidence-based | Pass | Months of Monday summaries showed that many at-risk orders traced back to purchase orders sent to suppliers with the wrong quantity, size, or price. |
+| Cross-functional | Pass | Purchasing and sales both change how they work. The sales manager has volunteered to be the champion. |
+| Precedent-setting | Pass | The comparison method and its test set of real orders could later check supplier invoices against purchase orders. |
+| Aligned to the roadmap | Pass | Dana's roadmap already lists order accuracy as a priority for the coming quarter. |
+| Non-redundant | Pass | Checking purchase orders for errors is a different category of work from summarizing late orders. |
+| Dependency-aware | Partial | The check reuses the scheduled order export the first initiative set up, and that export has failed twice in the past month. It stays next in line and launches once the export runs cleanly. |
 
 One partial. Northfield stabilizes the export first, then launches.
 
@@ -126,7 +128,7 @@ After a first win, candidates multiply. Run each one through the six questions a
 1. Launch a candidate that passes all six. If more than one does, pick the one that gives later initiatives the most to inherit.
 2. Close the gap on partials. A partial has a named fix, and the candidate waits until the fix is done.
 3. Treat redundant ideas as iterations. Log them, give them to the owner of the original initiative, and schedule them without letting them crowd out new initiatives.
-4. Shelve candidates with several fails, and keep the runners-up for the next round.
+4. Shelve candidates with a fail, and keep the runners-up for the next round.
 
 Look closely at Dependency-aware. A strong candidate that fails it still waits, however many initiatives you have already shipped.
 

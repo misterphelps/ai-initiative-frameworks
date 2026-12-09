@@ -25,4 +25,4 @@ Contributions are released under [CC BY 4.0](https://creativecommons.org/license
 
 ## The skill and your approval
 
-Nothing in the skill sends feedback for you. It may offer to draft a message, and it shows you the draft. It sends or submits only after you approve that exact text and say where it goes.
+The skill never sends feedback on its own. It shows you the exact text and the destination, and sends or submits only after you approve.
