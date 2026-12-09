@@ -15,11 +15,11 @@ The criteria, the pass and fail conditions, and the worked examples live in thos
 
 Ask one question: has a first AI initiative already succeeded at this company?
 
-Count it as succeeded only when the initiative runs in production, its result is measured against a baseline, the team has accepted it, and a later initiative could build on it. That is the "done" definition in [EXPAND.md](EXPAND.md).
+Count it as succeeded only when the initiative runs in production, its result is measured against a baseline, the team has accepted it, internal stakeholders are engaged, and a later initiative could build on it. That is the "done" definition in [EXPAND.md](EXPAND.md).
 
 - No, or not yet, or the first one never really worked: use [SIMPLER.md](SIMPLER.md).
 - Yes: use [EXPAND.md](EXPAND.md).
-- Unsure: ask which of the four parts is missing. If any is, use SIMPLER and choose a candidate that closes the gap.
+- Unsure: ask which of the five parts is missing. If any is, use SIMPLER and choose a candidate that closes the gap.
 
 If the company is far outside $2M to $25M in revenue, say once who the frameworks were written for, then proceed with the person's real situation anyway.
 

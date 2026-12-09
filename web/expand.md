@@ -1,6 +1,6 @@
 # EXPAND: Six Questions for Choosing What Comes After Your First AI Win
 
-Version 1.0 (2026-12-09)
+Version 1.1 (2026-12-09)
 
 A free framework from Productivity Engines for choosing which AI initiative comes after your first win. Use it as a checklist with your leadership team.
 
@@ -8,7 +8,7 @@ Created by Paul Phelps, Productivity Engines. Licensed under CC BY 4.0 (https://
 
 ## When to use it
 
-Use EXPAND only after a first initiative has met its "done" definition. Here, done means four things are true: the initiative runs in production, its result is measured against a baseline, the team has accepted it, and a later initiative could build on its data, its workflow, or what it taught you. If any of those is missing, run another initiative through [the SIMPLER page](https://github.com/misterphelps/ai-initiative-frameworks/blob/main/SIMPLER.md) first, choosing one that closes the gap.
+Use EXPAND only after a first initiative has met its "done" definition. Here, done means five things are true: the initiative runs in production, its result is measured against a baseline, the team has accepted it, your internal stakeholders are engaged, and a later initiative could build on its data, its workflow, or what it taught you. If any of those is missing, run another initiative through [the SIMPLER page](https://github.com/misterphelps/ai-initiative-frameworks/blob/main/SIMPLER.md) first, choosing one that closes the gap.
 
 EXPAND is written for companies with roughly $2M to $25M in revenue. After a first win, the list of candidates grows quickly. A skeptical manager wants a version for their team, a vendor pitches a platform, and someone suggests thinking bigger. EXPAND gives you a filter so the next initiative is chosen by logic and the roadmap keeps its shape.
 
@@ -106,7 +106,7 @@ Does everything it needs from your earlier initiatives exist today and run relia
 
 ## Worked example
 
-Northfield Supply is a fictional company, invented for this guide. It distributes industrial fasteners and has 60 employees and about $14M in revenue. Its first initiative, the weekly late-order summary for Dana, the owner, and the operations manager, has met the done definition. It runs every Monday, the report that took three hours now takes about 30 minutes, the operations coordinator trusts it, and the team has started asking what else could work this way.
+Northfield Supply is a fictional company, invented for this guide. It distributes industrial fasteners and has 60 employees and about $14M in revenue. Its first initiative, the weekly late-order summary for Dana, the owner, and the operations manager, has met the done definition. It runs every Monday, the report that took three hours now takes about 30 minutes, the operations coordinator trusts it, and the sales and purchasing managers have started asking what else could work this way.
 
 The next candidate is a purchase order check. Before a purchase order goes to a supplier, an assistant compares it against the sales order it fulfills and flags mismatches in quantity, size, or price for a person to review. It serves purchasing and sales.
 

@@ -1,6 +1,6 @@
 # AI Initiative Frameworks
 
-Version 1.0 (2026-12-09)
+Version 1.1 (2026-12-09)
 
 Two short frameworks for deciding which AI initiative to do first and which to do next. Created by Paul Phelps of Productivity Engines, LLC.
 

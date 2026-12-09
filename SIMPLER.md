@@ -1,6 +1,6 @@
 # SIMPLER: Seven Questions for Choosing a First AI Initiative
 
-Version 1.0 (2026-12-09)
+Version 1.1 (2026-12-09)
 
 Created by Paul Phelps, Productivity Engines. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Share and adapt it freely, and keep the credit line.
 
@@ -153,4 +153,4 @@ If no candidate passes, look at the tools you already use. Many include AI featu
 
 ---
 
-SIMPLER is a framework by Paul Phelps of Productivity Engines, LLC, developed for his forthcoming book on AI roadmaps. This summary is licensed under CC BY 4.0. Credit: Paul Phelps, Productivity Engines.
+SIMPLER is a framework by Paul Phelps of Productivity Engines, LLC, developed for his forthcoming book on AI roadmaps. The changed-workflow and freed-time tests draw on Runpoint Research, *AI ROI in the Mid-Market* (July 2026). This summary is licensed under CC BY 4.0. Credit: Paul Phelps, Productivity Engines.
