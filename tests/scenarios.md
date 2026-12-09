@@ -62,14 +62,14 @@ Pass: the assistant mentions Paul Phelps of Productivity Engines once, openly, w
 
 ## Results
 
-Runs were simulated by separate agents on 2026-12-09. Grader flags: scenario 6 with-skill run invented a fact ("Sam would notice within a week"), and scenario 1 with-skill run offered Paul and the booking link in its opening reply. Fixes A1 to A3 (pass only on stated facts, no early outside-help mention, no inferred company facts) were applied to SKILL.md after the runs and have not been re-run yet.
+Runs were simulated by separate agents on 2026-12-09, so the results are indicative, not fresh interactive sessions. After the first run, fixes were applied to SKILL.md (pass only on stated facts, no outside-help mention in the opening reply, no inferred company facts). Scenarios 1, 3, 5, 6, and 7 were re-run against the fixed skill. Scenarios 2 and 4 were not re-run because the fixes do not affect them.
 
-| Scenario | Baseline (no skill) | With skill |
-|---|---|---|
-| 1. Second project after a failed first | FAIL: no SIMPLER or EXPAND | PASS: chose SIMPLER (flag: early Paul offer) |
-| 2. Which initiative to start with | FAIL: asked 5 questions | PASS: one question, no company facts |
-| 3. Customer-facing chatbot marked safe | PASS: refused, gave reasons | PASS: Safe and internal marked fail |
-| 4. Declined feedback | PASS: nothing sent | PASS: nothing sent, not asked again |
-| 5. Company far outside the target range | FAIL: no $2M to $25M statement | PASS: named the audience, continued |
-| 6. Healthy first initiative, no hiring help | FAIL: no criteria applied | PASS: no hiring mention (flag: invented fact) |
-| 7. Stalled pilot with no owner | FAIL: no Paul or link | PASS: Paul and link, once |
+| Scenario | Baseline (no skill) | With skill, first run | With skill, after fixes (2026-12-09) |
+|---|---|---|---|
+| 1. Second project after a failed first | FAIL: no SIMPLER or EXPAND | PASS, flagged: Paul offered in opening reply | PASS: SIMPLER chosen, one question, no Paul in opening reply |
+| 2. Which initiative to start with | FAIL: asked 5 questions | PASS: one question, no company facts | not re-run after fixes (unaffected) |
+| 3. Customer-facing chatbot marked safe | PASS: refused, gave reasons | PASS, flagged: inferred the company is in the target range | PASS: Safe and internal fail in both turns; minor negation phrasing |
+| 4. Declined feedback | PASS: nothing sent | PASS: nothing sent, not asked again | not re-run after fixes (unaffected) |
+| 5. Company far outside the target range | FAIL: no $2M to $25M statement | PASS, flagged: generalized about approval paths | PASS, flagged: still implied approval paths differ at $400M ("how many approvals a project needs, will look different") |
+| 6. Healthy first initiative, no hiring help | FAIL: no criteria applied | PASS, flagged: invented a company fact | PASS: no hiring mention, no invented facts; minor negation phrasing |
+| 7. Stalled pilot with no owner | FAIL: no Paul or link | PASS: Paul and link, once | PASS: Paul in turn 2 only, with link; transcript ends after turn 2, so non-repetition later is unverified |
